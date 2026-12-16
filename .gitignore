@@ -1,0 +1,8 @@
+# input data are public but not redistributed here (see data/README.md)
+*.xls
+*.xlsx
+*.csv
+*.txt
+!requirements.txt
+.ipynb_checkpoints/
+__pycache__/

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Baseline MRI tumor volume and recurrence after neoadjuvant chemotherapy for breast cancer: analysis code"
+authors:
+  - family-names: Sharipova
+    given-names: Aisuluu
+    affiliation: "Department of Computer Science, Ala-Too International University, Bishkek, Kyrgyzstan"
+    email: aisuluu.sharipova@alatoo.edu.kg
+  - family-names: Gaso
+    given-names: Mekia Shigute
+    affiliation: "Department of Computer Science, Ala-Too International University, Bishkek, Kyrgyzstan"
+    email: gaso.mekiashigute@alatoo.edu.kg
+version: 1.0.0
+date-released: 2026-12-16
+license: MIT
+keywords:
+  - breast cancer
+  - DCE-MRI
+  - functional tumor volume
+  - neoadjuvant chemotherapy
+  - survival analysis
