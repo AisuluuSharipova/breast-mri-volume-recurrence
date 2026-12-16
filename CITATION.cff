@@ -11,6 +11,8 @@ authors:
     affiliation: "Department of Computer Science, Ala-Too International University, Bishkek, Kyrgyzstan"
     email: gaso.mekiashigute@alatoo.edu.kg
 version: 1.0.0
+doi: 10.5281/zenodo.25298541
+repository-code: https://github.com/AisuluuSharipova/breast-mri-volume-recurrence
 date-released: 2026-12-16
 license: MIT
 keywords:

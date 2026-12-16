@@ -1,5 +1,7 @@
 # Baseline MRI tumor volume and recurrence after neoadjuvant chemotherapy for breast cancer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25298541.svg)](https://doi.org/10.5281/zenodo.25298541)
+
 Analysis code for the study **"Baseline MRI Tumor Volume and Recurrence After Neoadjuvant Chemotherapy for Breast Cancer: Hypotheses Defined on a Development Cohort and Tested in Two Open Cohorts"**.
 
 **Authors:** Aisuluu Sharipova, Mekia Shigute Gaso. Department of Computer Science, Ala-Too International University, Bishkek, Kyrgyzstan.
@@ -69,4 +71,8 @@ The survival functions are written by hand with NumPy and SciPy and cross-checke
 
 ## Citation
 
-If you use this code, please cite the repository; see `CITATION.cff`. The Zenodo DOI will be added after the first release.
+If you use this code, please cite:
+
+> Sharipova A., Gaso M.S. Baseline MRI tumor volume and recurrence after neoadjuvant chemotherapy for breast cancer: analysis code (version v1.0.0). Zenodo, 2026. https://doi.org/10.5281/zenodo.25298542
+
+All versions of the code: https://doi.org/10.5281/zenodo.25298541. See also `CITATION.cff`.
